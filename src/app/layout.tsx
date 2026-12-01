@@ -3,7 +3,7 @@ import { Montserrat } from "next/font/google";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "Portfolio | Olena Lastivka",
   description: "Olena Lastivka's portfolio website",
 };
 

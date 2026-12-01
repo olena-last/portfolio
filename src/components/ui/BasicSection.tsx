@@ -6,6 +6,8 @@ interface BasicSectionProps {
     title: string;
     children: ReactNode;
     layout?: "sidebar" | "stacked";
+    background?: string;
+    foreground?: string;
 }
 
 export default function BasicSection({
@@ -13,12 +15,18 @@ export default function BasicSection({
     number,
     title,
     children,
-    layout = "sidebar"
+    layout = "sidebar",
+    background = "var(--background)",
+    foreground = "var(--foreground)"
 }: BasicSectionProps) {
     return (
         <section
             id={id}
             className="section border-b border-hairline py-20"
+            style={{
+                backgroundColor: background,
+                color: foreground
+            }} 
         >
             <div className="page-container">
 
@@ -31,7 +39,7 @@ export default function BasicSection({
                 >
                     <div>
                         <span>{number}</span>
-                        <h2>{title}</h2>
+                        <h2 style={{ color: foreground }}>{title}</h2>
                     </div>
 
                     <div>
