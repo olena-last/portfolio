@@ -8,6 +8,7 @@ interface BasicSectionProps {
     layout?: "sidebar" | "stacked";
     background?: string;
     foreground?: string;
+    titleLayout?: "default" | "inline";
 }
 
 export default function BasicSection({
@@ -17,7 +18,8 @@ export default function BasicSection({
     children,
     layout = "sidebar",
     background = "var(--background)",
-    foreground = "var(--foreground)"
+    foreground = "var(--foreground)",
+    titleLayout = "default"
 }: BasicSectionProps) {
     return (
         <section
@@ -37,9 +39,28 @@ export default function BasicSection({
                             : "flex flex-col gap-10"
                     }
                 >
-                    <div>
-                        <span>{number}</span>
-                        <h2 style={{ color: foreground }}>{title}</h2>
+                    <div
+                        className={
+                             titleLayout === "inline"
+                                ? "flex items-center gap-3"
+                                : "flex flex-col gap-2"
+                        }
+                    >
+                        <span className="text-sm">{number}</span>
+
+                        {titleLayout === "inline" && (
+                            <span aria-hidden="true">·</span>
+                        )}
+
+                        <h2
+                            className={
+                                titleLayout === "inline"
+                                    ? "text-sm! font-normal!"
+                                    : "text-2xl font-bold"
+                            }
+                        >
+                            {title}
+                    </h2>
                     </div>
 
                     <div>
