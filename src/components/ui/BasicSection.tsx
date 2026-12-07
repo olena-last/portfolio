@@ -56,7 +56,7 @@ export default function BasicSection({
                             className={
                                 titleLayout === "inline"
                                     ? "text-sm! font-normal!"
-                                    : "text-2xl font-bold"
+                                    : "text-2xl! font-bold"
                             }
                         >
                             {title}

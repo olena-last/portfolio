@@ -39,7 +39,7 @@ export default function Contact() {
                     </a>
 
                     <a
-                        href="YOUR_LINKEDIN_URL"
+                        href="https://www.linkedin.com/in/olena-lastivka-5805a7161/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors"
