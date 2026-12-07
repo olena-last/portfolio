@@ -1,3 +1,4 @@
+
 import { ReactNode } from "react";
 
 interface BasicSectionProps {
@@ -24,29 +25,31 @@ export default function BasicSection({
     return (
         <section
             id={id}
-            className="section border-b border-hairline py-20"
+            className="section border-b border-hairline py-12 md:py-20"
             style={{
                 backgroundColor: background,
                 color: foreground
-            }} 
+            }}
         >
             <div className="page-container">
 
                 <div
                     className={
                         layout === "sidebar"
-                            ? "grid grid-cols-1 md:grid-cols-[180px_minmax(0,1fr)] gap-10 md:gap-16"
-                            : "flex flex-col gap-10"
+                            ? "grid grid-cols-1 md:grid-cols-[180px_minmax(0,1fr)] gap-6 md:gap-16"
+                            : "flex flex-col gap-6 md:gap-10"
                     }
                 >
                     <div
                         className={
-                             titleLayout === "inline"
+                            titleLayout === "inline"
                                 ? "flex items-center gap-3"
                                 : "flex flex-col gap-2"
                         }
                     >
-                        <span className="text-sm">{number}</span>
+                        <span className="text-xs md:text-sm">
+                            {number}
+                        </span>
 
                         {titleLayout === "inline" && (
                             <span aria-hidden="true">·</span>
@@ -56,14 +59,14 @@ export default function BasicSection({
                             className={
                                 titleLayout === "inline"
                                     ? "text-sm! font-normal!"
-                                    : "text-2xl! font-bold"
+                                    : "text-xl! md:text-2xl! font-bold"
                             }
                         >
                             {title}
-                    </h2>
+                        </h2>
                     </div>
 
-                    <div>
+                    <div className="min-w-0">
                         {children}
                     </div>
 

@@ -1,4 +1,6 @@
 import BasicSection from "@/components/ui/BasicSection";
+import SkillRow from "@/components/ui/SkillRow";
+import { skills } from "@/data/skills";
 
 export default function Skills() {
     return (
@@ -8,7 +10,13 @@ export default function Skills() {
             title="Skills"
         >
             <div>
-                My Skills content goes here. You can add more details about your technical skills, certifications, and other qualifications in this section.
+                {skills.map((skill) => (
+                    <SkillRow
+                        key={skill.title}
+                        title={skill.title}
+                        items={skill.items}
+                    />
+                ))}
             </div>
         </BasicSection>
     );

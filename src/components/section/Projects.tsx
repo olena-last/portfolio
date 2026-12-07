@@ -1,5 +1,6 @@
-
 import BasicSection from "@/components/ui/BasicSection";
+import ProjectCard from "@/components/ui/ProjectCard";
+import { projects } from "@/data/projects";
 
 export default function Projects() {
     return (
@@ -9,9 +10,14 @@ export default function Projects() {
             title="Projects"
             layout="stacked"
         >
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            Content for the Projects section goes here. You can add more details about your projects, including descriptions, links, and images.
-        </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {projects.map((project) => (
+                    <ProjectCard
+                        key={project.title}
+                        {...project}
+                    />
+                ))}
+            </div>
         </BasicSection>
     );
 }

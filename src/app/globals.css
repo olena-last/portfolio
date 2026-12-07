@@ -149,7 +149,7 @@ textarea::placeholder {
 }
 
 .section {
-  padding-block: var(--section-spacing);
+  width: 100%;
 }
 
 /* ========================================
@@ -158,14 +158,12 @@ textarea::placeholder {
 
 @media (max-width: 768px) {
   :root {
-    --page-padding: 20px;
-    --section-spacing: 64px;
+    --page-padding: 24px;
   }
 }
 
 @media (max-width: 480px) {
   :root {
-    --page-padding: 16px;
-    --section-spacing: 48px;
+    --page-padding: 20px;
   }
 }

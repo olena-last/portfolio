@@ -1,5 +1,6 @@
-
 import BasicSection from "@/components/ui/BasicSection";
+import ExperienceRow from "@/components/ui/ExperienceRow";
+import { experience } from "@/data/experience";
 
 export default function Experience() {
     return (
@@ -9,7 +10,15 @@ export default function Experience() {
             title="Experience"
         >
             <div>
-                My Experience content goes here. You can add more details about your work experience, projects, and achievements in this section.
+                {experience.map((job) => (
+                    <ExperienceRow
+                        key={`${job.company}-${job.period}`}
+                        period={job.period}
+                        role={job.role}
+                        company={job.company}
+                        description={job.description}
+                    />
+                ))}
             </div>
         </BasicSection>
     );
