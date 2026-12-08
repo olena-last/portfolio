@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "Портфоліо | Олена Ластівка",
+    "description": "Сайт-портфоліо Олени Ластівки"
+  },
+  "nav": {
+    "home": "Головна",
+    "about": "Про мене",
+    "experience": "Досвід",
+    "projects": "Проєкти",
+    "skills": "Навички",
+    "contact": "Контакти",
+    "mainNavigation": "Головна навігація",
+    "languageSwitcher": "Змінити мову"
+  },
+  "sections": {
+    "about": "Про мене",
+    "experience": "Досвід",
+    "projects": "Проєкти",
+    "skills": "Навички",
+    "contact": "Контакти"
+  },
+  "hero": {
+    "tagline": "Full-stack розробниця • Південна Корея",
+    "title": "Привіт, я Олена",
+    "intro": "Фронтенд — на HTML, CSS і JavaScript. Бекенд — на PHP. Одна людина, яка проведе фічу від шаблону до бази даних і назад.",
+    "cta": "Переглянути проєкти"
+  },
+  "about": {
+    "photoAlt": "Фото Олени Ластівки"
+  },
+  "experience": {
+    "current": "Дотепер"
+  },
+  "projects": {
+    "imageAlt": "Попередній перегляд: {title}",
+    "visitLink": "Відкрити {title}"
+  },
+  "contact": {
+    "heading": "Маєте проєкт чи вакансію? Поговорімо!",
+    "cta": "Зв'язатися",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "resume": "Резюме (PDF)"
+  },
+  "footer": {
+    "copyright": "© {year} Олена Ластівка. Дизайн і розробка — мої.",
+    "backToTop": "Нагору"
+  }
+}

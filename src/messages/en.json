@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "Portfolio | Olena Lastivka",
+    "description": "Olena Lastivka's portfolio website"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "mainNavigation": "Main navigation",
+    "languageSwitcher": "Change language"
+  },
+  "sections": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "Full-stack Developer • South Korea",
+    "title": "Hello, I'm Olena",
+    "intro": "Frontend in HTML, CSS and JavaScript. Backend in PHP. One person who can take a feature from the template to the database and back.",
+    "cta": "View My Projects"
+  },
+  "about": {
+    "photoAlt": "Photo of Olena Lastivka"
+  },
+  "experience": {
+    "current": "Current"
+  },
+  "projects": {
+    "imageAlt": "{title} preview",
+    "visitLink": "Visit {title}"
+  },
+  "contact": {
+    "heading": "Have a project or a role in mind? Let's talk!",
+    "cta": "Get in touch",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "resume": "Résumé (PDF)"
+  },
+  "footer": {
+    "copyright": "© {year} Olena Lastivka. Designed and built by me.",
+    "backToTop": "Back to Top"
+  }
+}

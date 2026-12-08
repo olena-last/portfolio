@@ -1,3 +1,5 @@
+import { useTranslations } from "next-intl";
+
 type ProjectCardProps = {
     title: string;
     description: string;
@@ -6,21 +8,16 @@ type ProjectCardProps = {
     link?: string;
 };
 
-export default function ProjectCard({
-    title,
-    description,
-    image,
-    technologies,
-    link,
-}: ProjectCardProps) {
+export default function ProjectCard({ title, description, image, technologies, link }: ProjectCardProps) {
+    const t = useTranslations("projects");
     return (
         <article className="flex flex-col gap-4">
 
             {/* Project image */}
             <div className="aspect-video overflow-hidden rounded-md bg-surface-muted">
-                <img
+                <img 
                     src={image}
-                    alt={`${title} preview`}
+                    alt={t("imageAlt", { title })}
                     className="h-full w-full object-cover"
                 />
             </div>
@@ -36,7 +33,7 @@ export default function ProjectCard({
                         href={link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`Visit ${title}`}
+                        aria-label={t("visitLink", { title })}
                         className="text-text-secondary hover:text-foreground"
                     >
                         ↗

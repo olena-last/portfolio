@@ -1,30 +1,26 @@
 
+import { useTranslations } from "next-intl";
 import BasicSection from "@/components/ui/BasicSection";
 
 export default function Contact() {
+    const t = useTranslations();
+
     return (
         <BasicSection
             id="contact-section"
             number="05"
-            title="Contact"
+            title={t("sections.contact")}
             layout="stacked"
             background="var(--inversed-background)"
             foreground="var(--inversed-foreground)"
             titleLayout="inline"
         >
             <div className="flex flex-col gap-8">
-                <h2>
-                    Have a project or a role in
-                    <br />
-                    mind? Let's talk!
-                </h2>
+                <h2 className="max-w-xl">{t("contact.heading")}</h2>
 
                 {/* Email CTA */}
-                <a
-                    href="mailto:olenalastivka93@gmail.com"
-                    className="text-2xl md:text-4xl font-medium text-text-on-dark-muted hover:text-white transition-colors duration-200 w-fit"
-                >
-                    Get in touch <span aria-hidden="true">↗</span>
+                <a href="mailto:olenalastivka93@gmail.com" className="...">
+                    {t("contact.cta")} <span aria-hidden="true">↗</span>
                 </a>
 
                 {/* Social and CV links */}
@@ -35,7 +31,7 @@ export default function Contact() {
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors"
                     >
-                        GitHub
+                        {t("contact.github")}
                     </a>
 
                     <a
@@ -44,7 +40,7 @@ export default function Contact() {
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors"
                     >
-                        LinkedIn
+                        {t("contact.linkedin")}
                     </a>
 
                     <a
@@ -53,7 +49,7 @@ export default function Contact() {
                         rel="noopener noreferrer"
                         className="hover:text-white transition-colors"
                     >
-                        Résumé (PDF)
+                        {t("contact.resume")}
                     </a>
                 </div>
             </div>

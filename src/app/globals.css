@@ -26,7 +26,7 @@
   --white: #FFFFFF;
 
   /* Typography */
-  --font-body: var(--font-montserrat), sans-serif;
+  --font-body: var(--font-montserrat), var(--font-noto-kr), sans-serif;
 
   /* Layout */
   --container-width: 1200px;
